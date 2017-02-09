@@ -1,1 +1,1 @@
-* [线性代数](/mathematics/Linear algebra/home)
+* [线性代数](/mathematics/Linearalgebra/home)
