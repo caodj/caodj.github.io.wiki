@@ -1,1 +1,1 @@
-Welcome to the caodj.github.io wiki!
+* [数学] (/mathematics/home)
