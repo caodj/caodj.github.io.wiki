@@ -1,1 +1,1 @@
-* [数学] (/mathematics/home)
+*[数学](/mathematics/home)
