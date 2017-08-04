@@ -1,3 +1,3 @@
 
-* [windows](#/windows-操作)
+* [windows](#/windows-bash)
 * [[数学|/mathematics/home]]
