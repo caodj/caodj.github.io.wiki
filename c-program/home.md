@@ -8,7 +8,7 @@ struct XX{
 XX 就是结构标记
 
 # 分配内存
-- `void * malloc(int n);`
+- `c void * malloc(int n);`
 - `void * calloc(int n, int size);`
 - `void * realloc(void *p, int n);`
 
