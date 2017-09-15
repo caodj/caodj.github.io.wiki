@@ -2,3 +2,4 @@
 * [windows](windows-操作)
 * [数学](mathematics/home)
 * [c语言](c program/home)
+* [golang](c program/golang/home)
