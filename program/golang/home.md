@@ -1,1 +1,1 @@
-* [环境配置](program/golang/env)
+* [环境配置](program/golang/go环境配置)
