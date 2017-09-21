@@ -1,4 +1,4 @@
-##influxdb时间
+## influxdb时间
 在cli中显示的时间修改为非时间戳格式
 
    * 启动cli时指定参数 `influx -precision rfc3339`  
