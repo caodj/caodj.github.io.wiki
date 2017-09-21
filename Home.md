@@ -3,3 +3,4 @@
 * [数学](mathematics/home)
 * [c语言](c program/home)
 * [golang](program/golang/home)
+* [influxdb](influxdb)
