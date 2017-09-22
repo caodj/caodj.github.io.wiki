@@ -14,3 +14,8 @@
 `LIBRARY_PATH` 为libzmq.dll所在目录.这些目录必须在系统环境变量里设置,如果在终端临时设置则不起作用
 
     **ps:** `%~dp0`环境变量表示当前执行命令的目录,包括最后的`\`符号
+
+## zeromq参考资料
+
+1. [设置参数](http://api.zeromq.org/3-2:zmq-setsockopt)- 可以设置队列大小等
+2. [zmq指南](https://github.com/anjuke/zguide-cn)
