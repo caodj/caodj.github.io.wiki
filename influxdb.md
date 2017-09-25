@@ -2,7 +2,7 @@
 在cli中显示的时间修改为非时间戳格式
 
    * 启动cli时指定参数 `influx -precision rfc3339`  
-   * 启动后终端中修改 `precision frf3339`
+   * 启动后终端中修改 `precision rrf3339`
 
 ## 常用操作
 
